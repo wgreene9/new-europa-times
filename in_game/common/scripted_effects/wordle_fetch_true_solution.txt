@@ -1,8 +1,8 @@
 ﻿wordle_fetch_solution = {
-	set_variable = { name = wordle_true_id value = 2001 }
-	set_variable = { name = wordle_true_1 value = 26 }
-	set_variable = { name = wordle_true_2 value = 9 }
-	set_variable = { name = wordle_true_3 value = 12 }
-	set_variable = { name = wordle_true_4 value = 3 }
-	set_variable = { name = wordle_true_5 value = 8 }
+	set_variable = { name = wordle_true_id value = 2002 }
+	set_variable = { name = wordle_true_1 value = 1 }
+	set_variable = { name = wordle_true_2 value = 7 }
+	set_variable = { name = wordle_true_3 value = 1 }
+	set_variable = { name = wordle_true_4 value = 22 }
+	set_variable = { name = wordle_true_5 value = 5 }
 }
